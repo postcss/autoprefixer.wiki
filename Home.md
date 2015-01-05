@@ -1,3 +1,2 @@
-
-## [All support list](support-list)
+* [All supported properties, values and selectors](support-list)
 
