@@ -1,5 +1,3 @@
-# All support list
-
 ### border-radius
 
 * border-radius
