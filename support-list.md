@@ -1,2 +1,155 @@
 # All support list
 
+### border-radius
+
+* border-radius
+* border-top-left-radius
+* border-top-right-radius
+* border-bottom-right-radius
+* border-bottom-left-radius
+
+### box-shadow
+
+### animation
+
+* animation
+* animation-name
+* animation-duration
+* animation-delay
+* animation-direction
+* animation-fill-mode
+* animation-iteration-count
+* animation-play-state
+* animation-timing-function
+* @keyframes
+
+### transition
+
+* transition
+* transition-property
+* transition-duration
+* transition-delay
+* transition-timing-function
+
+### transform
+
+* transform
+* transform-origin
+* perspective
+* perspective-origin
+* transform-style
+* backface-visibility
+
+### gradient
+
+* linear-gradient
+* radial-gradient
+* repeating-linear-gradient
+* repeating-radial-gradient
+
+### box-sizing
+
+### filter
+
+### columns
+
+* columns
+* column-width
+* column-gap
+* column-rule
+* column-rule-color
+* column-rule-width
+* column-count
+* column-rule-style
+* column-span
+* column-fill
+* break-before
+* break-after
+* break-inside
+
+### user-select
+
+### flex
+
+* display
+* flex
+* flex-grow
+* flex-shrink
+* flex-basis
+* flex-direction
+* flex-wrap
+* flex-flow
+* justify-content
+* order
+* align-items
+* align-self
+* align-content
+
+### calc
+
+### background
+
+* background-clip
+* background-origin
+* background-size
+
+### font-feature
+
+* font-feature-settings
+* font-variant-ligatures
+* font-language-override
+* font-kerning
+
+### border-image
+
+### ::selection
+
+### ::placeholder
+
+### hyphens
+
+### :fullscreen
+
+### tab-size
+
+### Intrinsic & extrinsic sizing
+
+* max-content
+* min-content
+* fit-content
+* fill-available
+
+### cursor
+
+* zoom-in
+* zoom-out
+* grab
+* grabbing
+
+### position
+
+* sticky
+
+### touch-action
+
+### text-decoration
+
+* text-decoration-style
+* text-decoration-line
+* text-decoration-color
+
+### text-size-adjust
+
+### mask
+
+* clip-path
+* mask
+* mask-clip
+* mask-composite
+* mask-image
+* mask-origin
+* mask-position
+* mask-repeat
+* mask-size
+
+### box-decoration-break
