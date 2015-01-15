@@ -155,3 +155,13 @@ Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postc
 * mask-size
 
 ### box-decoration-break
+
+### Shapes
+
+* shape-outside
+* shape-image-threshold
+* shape-margin
+
+### object-fit
+
+### object-position
