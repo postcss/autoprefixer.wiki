@@ -206,12 +206,10 @@ Only support:
 * margin-block-end
 * margin-inline-start
 * margin-inline-end
-
 * padding-block-start
 * padding-block-end
 * padding-inline-start
 * padding-inline-end
-
 * border-block-start
 * border-block-end
 * border-inline-start
