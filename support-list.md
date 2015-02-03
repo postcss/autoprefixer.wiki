@@ -165,3 +165,54 @@ Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postc
 ### object-fit
 
 ### object-position
+
+
+***
+
+## V5.1
+
+### resolution
+
+* min-resolution
+* max-resolution
+
+### @viewport
+
+* @viewport
+
+### text-emphasis
+
+Only support:
+
+* text-emphasis
+
+### image-rendering
+
+Only support:
+
+* image-rendering: crisp-edges
+
+### text-align-last
+
+* text-align-last
+
+### text-overflow
+
+* text-overflow
+
+### CSS Logical Properties
+
+* margin-block-start
+* margin-block-end
+* margin-inline-start
+* margin-inline-end
+
+* padding-block-start
+* padding-block-end
+* padding-inline-start
+* padding-inline-end
+
+* border-block-start
+* border-block-end
+* border-inline-start
+* border-inline-end
