@@ -190,7 +190,7 @@ Only support:
 
 Only support:
 
-* image-rendering: crisp-edges
+* <del>image-rendering: crisp-edges</del>(Changed in V5.2)
 
 ### text-align-last
 
@@ -214,3 +214,17 @@ Only support:
 * border-block-end
 * border-inline-start
 * border-inline-end
+
+## V5.2
+
+### appearance
+
+Only support:
+
+* appearance: none
+
+### image-rendering
+
+Only support:
+
+* image-rendering: pixelated
