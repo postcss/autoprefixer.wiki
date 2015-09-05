@@ -253,7 +253,7 @@ Only support:
 * filter()
 * backdrop-filter
 
-### CSS scroll snap points
+### CSS Scroll Snap Points
 
 * scroll-snap-type
 * scroll-snap-coordinate
