@@ -44,10 +44,10 @@ Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postc
 
 ### gradient
 
-* linear-gradient
-* radial-gradient
-* repeating-linear-gradient
-* repeating-radial-gradient
+* linear-gradient()
+* radial-gradient()
+* repeating-linear-gradient()
+* repeating-radial-gradient()
 
 ### box-sizing
 
@@ -87,7 +87,7 @@ Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postc
 * align-self
 * align-content
 
-### calc
+### calc()
 
 ### background
 
@@ -229,11 +229,12 @@ Only support:
 
 * image-rendering: pixelated
 
+*** 
+
 ## V6.0
 
 ### CSS Images
 
-* filter()
 * cross-fade()
 * image-set()
 
