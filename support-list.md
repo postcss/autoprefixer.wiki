@@ -228,3 +228,49 @@ Only support:
 Only support:
 
 * image-rendering: pixelated
+
+## V6.0
+
+### CSS Images
+
+* filter()
+* cross-fade()
+* image-set()
+
+### CSS Masks
+
+* mask-border
+* mask-border-source
+* mask-border-slice
+* mask-border-width
+* mask-border-outset
+* mask-border-repeat
+
+### CSS Filter
+
+* filter()
+* backdrop-filter
+
+### CSS scroll snap points
+
+* scroll-snap-type
+* scroll-snap-coordinate
+* scroll-snap-destination
+* scroll-snap-points-x 
+* scroll-snap-points-y
+
+### CSS Regions
+
+* flow-into
+* flow-from
+* region-fragment
+
+### CSS Writing Modes
+
+* writing-mode: horizontal-tb
+* writing-mode: vertical-rl
+* writing-mode: vertical-lr
+
+### ::backdrop
+
+* ::backdrop
