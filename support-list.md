@@ -237,6 +237,7 @@ Only support:
 
 * cross-fade()
 * image-set()
+* element()
 
 ### CSS Masks
 
