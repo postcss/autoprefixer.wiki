@@ -119,7 +119,7 @@ Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postc
 * max-content
 * min-content
 * fit-content
-* fill-available
+* <del>fill-available</del>(V6.2 Use fill instead of fill-available according spec changes.)
 
 ### cursor
 
