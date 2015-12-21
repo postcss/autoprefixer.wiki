@@ -190,7 +190,7 @@ Only support:
 
 Only support:
 
-* <del>image-rendering: crisp-edges</del>(Changed in V5.2)
+* <del>image-rendering: crisp-edges</del>(V5.2 Add prefixes for pixelated instead of crisp-edges)
 
 ### text-align-last
 
