@@ -290,8 +290,10 @@ Only support:
 
 ## V6.2
 
-### width: fill
+### Intrinsic & extrinsic sizing
 
-Use fill instead of fill-available according spec changes 
+Use fill instead of fill-available according spec changes.
+
+* fill
 
 ### text-emphasis-position
