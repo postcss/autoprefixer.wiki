@@ -219,9 +219,7 @@ Only support:
 
 ### appearance
 
-Only support:
-
-* appearance: none
+V6.2 add support for appearance with any values.
 
 ### image-rendering
 
@@ -276,3 +274,20 @@ Only support:
 ### ::backdrop
 
 * ::backdrop
+
+## V6.1
+
+### :read-only
+
+## V6.1.1
+
+### cursor: grab
+### cursor: grabbing
+
+## V6.2
+
+### width: fill
+
+Use fill instead of fill-available according spec changes 
+
+### text-emphasis-position
