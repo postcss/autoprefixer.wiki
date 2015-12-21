@@ -219,7 +219,11 @@ Only support:
 
 ### appearance
 
-V6.2 add support for appearance with any values.
+Only support:
+
+* <del>appearance: none</del>(V6.1 Add support for appearance with any values.)
+
+
 
 ### image-rendering
 
