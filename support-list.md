@@ -1,4 +1,4 @@
-Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postcss/autoprefixer/blob/master/data/prefixes.coffee)):
+Autoprefixer supports (readable copy of [data/prefixes](https://github.com/postcss/autoprefixer/blob/master/data/prefixes.js)):
 
 ***
 
